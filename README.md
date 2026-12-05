@@ -22,6 +22,7 @@ Try the complete native pipeline free in your own app, on your own routes. When 
 
 [![npm](https://img.shields.io/npm/v/react-native-background-location-pro-eval?style=flat&logo=npm&color=cb3837&label=eval)](https://www.npmjs.com/package/react-native-background-location-pro-eval)
 [![total downloads](https://img.shields.io/npm/d18m/react-native-background-location-pro-eval?style=flat&logo=npm&color=cb3837&label=total%20downloads)](https://www.npmjs.com/package/react-native-background-location-pro-eval)
+[![demo app](https://img.shields.io/badge/demo%20app-BgLocEvalDemo-181717?logo=github&logoColor=white)](https://github.com/126punith/BgLocEvalDemo)
 ![React Native](https://img.shields.io/badge/React%20Native-0.88-61DAFB?logo=react&logoColor=white)
 ![New Architecture](https://img.shields.io/badge/New%20Architecture-TurboModules-61DAFB?logo=react&logoColor=white)
 ![JSI](https://img.shields.io/badge/JSI-direct%20native%20calls-blueviolet)
@@ -80,6 +81,34 @@ In the demo, tracking starts in the foreground, then the app is backgrounded and
 
 ---
 
+## 📱 Run the demo app
+
+Prefer a ready-made host instead of wiring your own app? **[BgLocEvalDemo](https://github.com/126punith/BgLocEvalDemo)** is the sales-ready React Native app we use to validate this eval package — dashboard UI, deep links, and live-map ingestion server. It installs **`react-native-background-location-pro-eval` from public npm** (no local SDK checkout).
+
+<p align="center">
+  <a href="https://github.com/126punith/BgLocEvalDemo">
+    <img src="https://img.shields.io/badge/GitHub-BgLocEvalDemo-181717?style=for-the-badge&logo=github&logoColor=white" alt="BgLocEvalDemo on GitHub" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/126punith/BgLocEvalDemo">
+    <img src="https://img.shields.io/badge/clone%20%26%20run-demo%20host-0A7EA4?style=for-the-badge&logo=react&logoColor=white" alt="Clone and run the demo host" />
+  </a>
+</p>
+
+```sh
+git clone https://github.com/126punith/BgLocEvalDemo.git
+cd BgLocEvalDemo
+npm install
+cd ios && pod install && cd ..
+
+npm --prefix server install
+npm run server:start   # live map → http://localhost:3000
+npm start              # Metro
+npm run ios            # or: npm run android
+```
+
+---
+
 ## ✅ Try it free
 
 The evaluation build runs the full native pipeline:
@@ -89,6 +118,8 @@ The evaluation build runs the full native pipeline:
 - **Zero app wiring**: no `AppDelegate` edits and no module registration.
 
 It runs fully in your development builds. Production and store builds report `buildTier: 'release'` and tracking stays off until you [license the source](#-get-access).
+
+Want the full UI first? Clone **[BgLocEvalDemo](https://github.com/126punith/BgLocEvalDemo)** ([run steps above](#-run-the-demo-app)), then drop the same import into your app.
 
 ## Install
 
